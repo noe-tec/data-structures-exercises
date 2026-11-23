@@ -1,0 +1,26 @@
+title: Sliding window maximum
+mode: function
+points: 100
+time_limit_s: 1
+signature: int slidingMax(const int a[], int n, int k, int res[]);
+no_stl: true
+tags:
+- colas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Example
+  '02':
+    name: k = 1
+  '03':
+    name: k = n
+  h01:
+    name: Repeated values
+  h02:
+    name: Large, decreasing, k = 10^5
+    weight: 2
+  h03:
+    name: Large, increasing
+  h04:
+    name: Large, random

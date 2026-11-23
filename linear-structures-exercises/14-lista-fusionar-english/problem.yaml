@@ -1,0 +1,26 @@
+title: Merge two sorted lists
+mode: function
+points: 80
+time_limit_s: 2
+signature: Node* mergeLists(Node* a, Node* b);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Interleaved
+  '02':
+    name: One empty
+  '03':
+    name: All of a before b
+  h01:
+    name: Both empty
+  h02:
+    name: Values repeated across lists
+  h03:
+    name: The second goes first
+  h04:
+    name: Large
+    weight: 2

@@ -1,0 +1,26 @@
+title: 'Doubly linked list: remove a node'
+mode: function
+points: 100
+time_limit_s: 2
+signature: void removeNode(DNode*& head, DNode* node);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: In the middle
+  '02':
+    name: The head
+  '03':
+    name: The last one
+  h01:
+    name: 'Only node: becomes empty'
+    weight: 2
+  h02:
+    name: Second of two
+  h03:
+    name: Head of two
+  h04:
+    name: Large

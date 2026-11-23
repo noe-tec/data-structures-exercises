@@ -1,0 +1,29 @@
+title: Detect a cycle
+mode: function
+points: 100
+time_limit_s: 1
+signature: bool hasCycle(Node* head);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Cycle in the middle
+  '02':
+    name: No cycle
+  '03':
+    name: Cycle to the head
+  h01:
+    name: Empty list
+  h02:
+    name: One node pointing to itself
+  h03:
+    name: Repeated values, no cycle
+    weight: 2
+  h04:
+    name: Large, cycle at the end
+    weight: 2
+  h05:
+    name: Large, no cycle

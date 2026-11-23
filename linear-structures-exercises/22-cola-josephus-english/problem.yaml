@@ -1,0 +1,26 @@
+title: The Josephus problem
+mode: function
+points: 60
+time_limit_s: 2
+signature: void josephus(int n, int k, int order[]);
+no_stl: true
+tags:
+- colas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: n = 7, k = 3
+  '02':
+    name: k = 1
+  '03':
+    name: One person
+  h01:
+    name: k greater than n
+    weight: 2
+  h02:
+    name: n = 2, k = 2
+  h03:
+    name: Large, small k
+  h04:
+    name: Large, large k

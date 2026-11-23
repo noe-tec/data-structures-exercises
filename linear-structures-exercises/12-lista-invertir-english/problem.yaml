@@ -1,0 +1,25 @@
+title: Reverse a list
+mode: function
+points: 80
+time_limit_s: 2
+signature: Node* reverseList(Node* head);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Five nodes
+  '02':
+    name: Two nodes
+  '03':
+    name: One node
+  h01:
+    name: Empty list
+    weight: 2
+  h02:
+    name: Large
+    weight: 2
+  h03:
+    name: Repeated values

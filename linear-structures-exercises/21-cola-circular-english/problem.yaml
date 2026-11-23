@@ -1,0 +1,27 @@
+title: Queue in a circular array
+mode: function
+points: 80
+time_limit_s: 1
+signature: class CircularQueue { enqueue, dequeue, front, isEmpty, isFull, size }
+no_stl: true
+tags:
+- colas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Basic
+  '02':
+    name: It fills up
+  '03':
+    name: Wraps around
+  h01:
+    name: Capacity 1
+    weight: 2
+  h02:
+    name: Operations on an empty queue
+  h03:
+    name: 2·10^5 operations
+    weight: 2
+  h04:
+    name: Random, large capacity

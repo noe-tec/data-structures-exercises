@@ -1,0 +1,26 @@
+title: Insert into a sorted list
+mode: function
+points: 60
+time_limit_s: 2
+signature: Node* insertSorted(Node* head, int x);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: In the middle
+  '02':
+    name: New head
+  '03':
+    name: At the end
+  h01:
+    name: Empty list
+    weight: 2
+  h02:
+    name: Repeated value
+  h03:
+    name: One node, smaller x
+  h04:
+    name: Large

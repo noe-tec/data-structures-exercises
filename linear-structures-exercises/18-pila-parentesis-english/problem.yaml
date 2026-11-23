@@ -1,0 +1,31 @@
+title: Balanced brackets
+mode: function
+points: 60
+time_limit_s: 1
+signature: bool isBalanced(const char* s);
+no_stl: true
+tags:
+- pilas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Correctly nested
+  '02':
+    name: Closed by another type
+  '03':
+    name: With text
+  h01:
+    name: Empty string
+  h02:
+    name: Too many openings
+    weight: 2
+  h03:
+    name: Closing with nothing open
+    weight: 2
+  h04:
+    name: Just a closing bracket
+  h05:
+    name: Deep (10^5)
+  h06:
+    name: Deep, fails at the end

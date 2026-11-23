@@ -1,0 +1,27 @@
+title: Evaluate a postfix expression
+mode: function
+points: 80
+time_limit_s: 1
+signature: long long evalPostfix(const char* tokens[], int n);
+no_stl: true
+tags:
+- pilas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Sum and product
+  '02':
+    name: Order of subtraction and division
+  '03':
+    name: A single number
+  h01:
+    name: Negatives and truncating division
+    weight: 2
+  h02:
+    name: Chained subtraction and division
+    weight: 2
+  h03:
+    name: Deep stack
+  h04:
+    name: Long random

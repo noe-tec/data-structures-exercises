@@ -1,0 +1,25 @@
+title: Stack with linked nodes
+mode: function
+points: 80
+time_limit_s: 1
+signature: class Stack { push, pop, top, isEmpty, size }
+no_stl: true
+tags:
+- pilas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Basic
+  '02':
+    name: Empty it and fill it again
+  '03':
+    name: Pop on an empty stack
+  h01:
+    name: Size after many pushes
+  h02:
+    name: 2·10^5 operations
+    weight: 2
+  h03:
+    name: Random mix
+    weight: 2

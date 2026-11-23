@@ -1,0 +1,25 @@
+title: Length and sum of a list
+mode: function
+points: 40
+time_limit_s: 2
+signature: int length(Node* head); long long sum(Node* head);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Five nodes
+  '02':
+    name: One node
+  '03':
+    name: Negative values
+  h01:
+    name: Empty list
+    weight: 2
+  h02:
+    name: 'Large: the sum does not fit in int'
+    weight: 2
+  h03:
+    name: Random mix

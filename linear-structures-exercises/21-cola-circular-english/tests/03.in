@@ -1,0 +1,42 @@
+3
+40
+enqueue 0
+enqueue 100
+dequeue
+front
+enqueue 1
+enqueue 101
+dequeue
+front
+enqueue 2
+enqueue 102
+dequeue
+front
+enqueue 3
+enqueue 103
+dequeue
+front
+enqueue 4
+enqueue 104
+dequeue
+front
+enqueue 5
+enqueue 105
+dequeue
+front
+enqueue 6
+enqueue 106
+dequeue
+front
+enqueue 7
+enqueue 107
+dequeue
+front
+enqueue 8
+enqueue 108
+dequeue
+front
+enqueue 9
+enqueue 109
+dequeue
+front

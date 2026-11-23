@@ -1,0 +1,10 @@
+9
+enqueue 4
+dequeue
+enqueue 5
+enqueue 6
+dequeue
+enqueue 7
+dequeue
+dequeue
+empty

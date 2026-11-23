@@ -1,0 +1,26 @@
+title: Middle node and k-th from the end
+mode: function
+points: 80
+time_limit_s: 2
+signature: int middle(Node* head); int kthFromEnd(Node* head, int k);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Odd length
+  '02':
+    name: Even length
+  '03':
+    name: One node
+  h01:
+    name: 'k = n: the head'
+    weight: 2
+  h02:
+    name: Two nodes
+  h03:
+    name: Large, odd
+  h04:
+    name: Large, even

@@ -1,0 +1,27 @@
+title: Next greater element
+mode: function
+points: 100
+time_limit_s: 1
+signature: void nextGreater(const int a[], int n, int res[]);
+no_stl: true
+tags:
+- pilas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: Example
+  '02':
+    name: Increasing
+  '03':
+    name: Decreasing
+  h01:
+    name: One element
+  h02:
+    name: 'Repeated: strictly greater'
+    weight: 2
+  h03:
+    name: Large, decreasing (2·10^5)
+    weight: 2
+  h04:
+    name: Large, random

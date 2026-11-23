@@ -1,0 +1,26 @@
+title: Remove every occurrence
+mode: function
+points: 60
+time_limit_s: 2
+signature: Node* removeAll(Node* head, int x);
+no_stl: true
+tags:
+- listas-ligadas
+- estructuras-de-datos
+- english
+cases:
+  '01':
+    name: In the middle
+  '02':
+    name: Several at the start
+  '03':
+    name: Not present
+  h01:
+    name: 'All equal: becomes empty'
+    weight: 2
+  h02:
+    name: At the end
+  h03:
+    name: Empty list
+  h04:
+    name: Large
